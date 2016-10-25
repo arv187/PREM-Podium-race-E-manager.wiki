@@ -17,8 +17,11 @@ How to install paddock:
   `<li><a class="w3-padding-large" href="your_forum_url">Forum</a>`
   
    **To personalize footer links** (facebook, youtube, etc.) edit index.php file, search for:
+
   `<!-- Footer -->`
+
   `<footer class="w3-container w3-padding-64 w3-center w3-opacity w3-light-grey w3-xlarge">`
+
   `<a href="#" class="w3-hover-text-indigo"><i class="fa fa-facebook-official"></i></a>`
 
    `...`
