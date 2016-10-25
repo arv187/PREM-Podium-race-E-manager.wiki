@@ -9,10 +9,19 @@ How to install paddock:
 - Create and configure config.php (see config.php.dist)
 - Import mysql_structure.sql to a mysql database
 - Make sure config.php points to the right database
-- Personalitation If you have a forum you can set a link to your forum editing nav.php page.
+- Personalitation:
+  
+  **If you have a forum** you can set a link to your forum editing nav.php page.
   search for: "your_forum_url" phrase inside of file, there are two entries to be modified, and replace your_forum_url for your forum absolute url.
-  <a href="your_forum_url" class="w3-hover-red">Forum</a></li>
-  <li><a class="w3-padding-large" href="your_forum_url">Forum</a>
+  `<a href="your_forum_url" class="w3-hover-red">Forum</a></li>`
+  `<li><a class="w3-padding-large" href="your_forum_url">Forum</a>`
+  
+   **To personalize footer links** (facebook, youtube, etc.) edit index.php file, search for:
+  `<!-- Footer -->`
+  `<footer class="w3-container w3-padding-64 w3-center w3-opacity w3-light-grey w3-xlarge">`
+  `<a href="#" class="w3-hover-text-indigo"><i class="fa fa-facebook-official"></i></a>`
+   **Please, Dont remove or change github link and Powered by entries, thanks!**
+  
 
 # FAQ
 What do I need before installing PREM?
@@ -40,7 +49,7 @@ INSERT INTO `user` (`name`, `passwd`, `active`)
 VALUES ('admin', 'd033e22ae348aeb5660fc2140aec35850c4da997', 1);
 
 
-# Original Paddock instructions v0.7beta by demontpx, 
+# Original Paddock instructions v0.7beta by demontpx (OLD instructions), 
 which was originally created for the Dutch Racing League, is management software for races and race leagues, either in games or in real life. It can be used to create overviews of race results.
 Features
 
