@@ -20,7 +20,9 @@ How to install paddock:
   `<!-- Footer -->`
   `<footer class="w3-container w3-padding-64 w3-center w3-opacity w3-light-grey w3-xlarge">`
   `<a href="#" class="w3-hover-text-indigo"><i class="fa fa-facebook-official"></i></a>`
+
    `...`
+
    Change # symbol for your absolute url
    **Please, Dont remove or change github link and Powered by entries, thanks!**
   
