@@ -33,7 +33,7 @@ How to install paddock:
 # FAQ
 What do I need before installing PREM?
 
-You'll need a webserver with PHP 5 or better and a MySQL server. You'll need to rename config.php.dist to config.php and you should edit the variables inside it.
+You'll need a webserver with PHP 5.6 and a MySQL server. You'll need to rename config.php.dist to config.php and you should edit the variables inside it.
 
 The layout/style looks weird, what's wrong?
 
