@@ -9,11 +9,24 @@ Toni Vicente & Pablo Oña.
 
 Features
 
-* Import results from Assetto corsa json file, rFactor and LFSPoints XML files.
-* Show results of races per season.
-* Drivers are assigned to a team and teams are assigned to a division.
-* Support for different rulesets (points per finishing position/qualifying position/fastest lap).
-* Show the circuits with url image asociated.
+*     Responsive page.
+*     Import results from Assetto Corsa, rFactor and LFSPoints XML files.
+*     Show results of races per season.
+*     Drivers are assigned to a team and teams are assigned to a division.
+*     Support for different rulesets (points per finishing position/qualifying position/fastest lap).
+*     Show the races created with imagelink.
+*     Show the circuits with image asociated.
+*     Show the teams with drivers roster.
+*     Show the drivers with race records and image.
+*     Upload images.
+*     Show videos inserting youtube link.
+*     Show the rules to competition.
+*     Send simresults web page links to show in podium results web page.
+*     Register as driver with name & picture.
+*     Edit your rules and mods page with WYSIWYG tinymce editor.
+*     Show news and modules as next events, last results, etc. in main page.
+*     Apply sanctions to drivers.
+*     Multilenguage option
 
 License GNU General Public License version 3.0 (GPLv3)
 
