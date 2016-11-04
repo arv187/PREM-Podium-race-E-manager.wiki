@@ -31,11 +31,11 @@ How to install paddock:
   
 
 # FAQ
-What do I need before installing PREM?
+- What do I need before installing PREM?
 
 You'll need a webserver with PHP 5.6 and a MySQL server. You'll need to rename config.php.dist to config.php and you should edit the variables inside it.
 
-I'm getting all kinds of MySQL errors, what's wrong?
+- I'm getting all kinds of MySQL errors, what's wrong?
 
 Did you change the variables in config.php? Also, did you import the mysql_structure.sql file into the MySQL server? You can do that with this command:
 
@@ -43,7 +43,7 @@ mysql -u <username> -p <database> < mysql_structure.sql
 
 You could also paste the file into an SQL box in phpmyadmin.
 
-What is the admin password?
+- What is the admin password?
 
 admin
 
