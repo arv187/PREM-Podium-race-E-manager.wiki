@@ -35,9 +35,6 @@ What do I need before installing PREM?
 
 You'll need a webserver with PHP 5.6 and a MySQL server. You'll need to rename config.php.dist to config.php and you should edit the variables inside it.
 
-The layout/style looks weird, what's wrong?
-
-You need to rename style.css.dist to style.css. If you still think it's ugly, then change the stylesheet a bit ;).
 I'm getting all kinds of MySQL errors, what's wrong?
 
 Did you change the variables in config.php? Also, did you import the mysql_structure.sql file into the MySQL server? You can do that with this command:
