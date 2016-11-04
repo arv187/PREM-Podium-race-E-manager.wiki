@@ -9,6 +9,7 @@ How to install paddock:
 - Create and configure config.php (see config.php.dist)
 - Import mysql_structure.sql to a mysql database
 - Make sure config.php points to the right database
+- Change your default admin password  
 - Personalitation:
   
   **If you have a forum** you can set a link to your forum editing nav.php page.
