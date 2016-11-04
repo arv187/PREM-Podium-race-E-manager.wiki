@@ -26,7 +26,7 @@ How to install paddock:
 
    `...`
 
-   Change # symbol for your absolute url
+   Change # symbol for your absolute url.  
    **Please, Dont remove or change github link and Powered by entries, thanks!**
   
 
