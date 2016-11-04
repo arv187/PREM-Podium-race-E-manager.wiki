@@ -48,12 +48,9 @@ You could also paste the file into an SQL box in phpmyadmin.
 
 What is the admin password?
 
-You need to add a record to the user table.
-The password should be SHA1 hashed. This SQL statement will add the user admin with the password admin:
+admin
 
-INSERT INTO `user` (`name`, `passwd`, `active`)
-
-VALUES ('admin', 'd033e22ae348aeb5660fc2140aec35850c4da997', 1);
+Please, change this password for security!!!
 
 
 # Original Paddock instructions v0.7beta by demontpx (OLD instructions), 
