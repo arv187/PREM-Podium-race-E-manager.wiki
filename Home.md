@@ -5,7 +5,7 @@ Based on Paddock 7.10beta by: demontpx
 
 Podium by:
 
-Toni Vicente & Pablo Oña.
+Toni Vicente (Administrator) & Pablo Oña (Programmer).
 
 Features
 
