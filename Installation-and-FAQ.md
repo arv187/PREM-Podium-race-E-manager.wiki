@@ -1,6 +1,6 @@
 # Download
 
-[PREM is available for download from Github.](https://github.com/arv187/PREM-Podium-race-E-manager/releases/latest)
+[PREM is available for download from Github.](https://github.com/arv187/PREM-Podium-race-E-manager/releases/)
 
 #Installation
 
