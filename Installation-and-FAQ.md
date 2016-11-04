@@ -12,8 +12,8 @@ How to install paddock:
 - Personalitation:
   
   **If you have a forum** you can set a link to your forum editing nav.php page.
-  search for: "your_forum_url" phrase inside of file, there are two entries to be modified, and replace your_forum_url for your forum absolute url.
-  `<a href="your_forum_url" class="w3-hover-red">Forum</a></li>`
+  search for: "your_forum_url" phrase inside of file, there are two entries to be modified, and replace your_forum_url for your forum absolute url.  
+  `<a href="your_forum_url" class="w3-hover-red">Forum</a></li>`  
   `<li><a class="w3-padding-large" href="your_forum_url">Forum</a>`
   
    **To personalize footer links** (facebook, youtube, etc.) edit index.php file, search for:
