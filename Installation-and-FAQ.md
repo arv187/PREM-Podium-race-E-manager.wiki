@@ -50,6 +50,9 @@ admin
 
 Please, change this password for security!!!
 
+- Pilot without team not is showing as driver in results
+
+All pilots must be in a team to work.
 
 # Original Paddock instructions v0.7beta by demontpx (OLD instructions), 
 which was originally created for the Dutch Racing League, is management software for races and race leagues, either in games or in real life. It can be used to create overviews of race results.
