@@ -1,4 +1,3 @@
-https://youtu.be/9wvWJ3kfKSg
+# *Click in image to see video:
 
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/9wvWJ3kfKSg" frameborder="0" allowfullscreen></iframe>
+[![First steps to create a championship.](http://2.bp.blogspot.com/-ocQ03AESYnw/UoY33E8LiRI/AAAAAAAAAAA/c32HfrYNMVI/s1600/youtube-video.png)](https://youtu.be/9wvWJ3kfKSg "First steps to create a championship.")
