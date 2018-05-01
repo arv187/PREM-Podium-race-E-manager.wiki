@@ -5,7 +5,7 @@ Based on Paddock 7.10beta by: demontpx
 
 Podium by:
 
-Toni Vicente (Project administrator, web designer) & Pablo Oña (Programmer, web developer), Collaborators: Stefan Meissner (stmeissner).
+Toni Vicente (Project administrator, web designer) & Pablo Oña (Programmer, web developer), Contributors: Stefan Meissner (stmeissner).
 
 Features
 
