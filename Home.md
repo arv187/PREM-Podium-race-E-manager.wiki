@@ -1,5 +1,7 @@
 Welcome to the PREM-Podium-race-E-manager- wiki!
 
+**Use the rigth menu to navigate the wiki**
+
 PREM (Podium race e manager) is management software for races and race leagues. It can be used to create overviews of race results.
 Based on Paddock 7.10beta by: demontpx
 
